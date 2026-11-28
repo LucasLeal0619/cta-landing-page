@@ -1,6 +1,16 @@
 # CTA — protótipo de landing page
 
-Abra `index.html` no navegador. Não precisa instalar dependências, configurar banco ou executar servidor. HTML, CSS e JavaScript estão no mesmo arquivo. Ilustração vetorial conceitual embutida, sem imagens externas. Menu responsivo, links de navegação, telefone e mapa.
+Abra `index.html` no navegador. Não precisa instalar dependências, configurar banco ou executar servidor. Ilustração vetorial conceitual própria, sem imagens externas. Menu responsivo, links de navegação, telefone e mapa.
+
+## Estrutura
+
+```
+index.html            # marcação da página
+assets/
+  css/style.css       # estilos (variáveis de cor em :root)
+  js/main.js          # menu responsivo
+  img/hero-car.svg    # ilustração do hero
+```
 
 ## Antes de publicar
 - Telefone (61) 3036-7087 informado pelo solicitante; links de ligação e botão flutuante configurados. Confirmar se há WhatsApp antes de adicionar esse canal. Validar nome, endereço, horários e serviços com o responsável.

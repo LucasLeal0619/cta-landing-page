@@ -1,0 +1,505 @@
+/* ==========================================================================
+   CTA – Centro Técnico Automotivo · Landing page
+   ========================================================================== */
+
+/* Variáveis
+   ========================================================================== */
+:root {
+  --ink: #16191e;
+  --muted: #5d6470;
+  --red: #c91f36;
+  --red-dark: #a6172b;
+  --red-light: #ff8795;
+  --paper: #f5f6f8;
+  --line: #e0e3e8;
+  --white: #fff;
+}
+
+/* Base
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f28b99;
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: min(1120px, calc(100% - 48px));
+  margin: auto;
+}
+
+/* Componentes reutilizáveis
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: var(--red);
+  color: var(--white);
+  font-weight: 750;
+  border-radius: 7px;
+  padding: 13px 20px;
+  min-height: 48px;
+}
+
+.btn:hover {
+  background: var(--red-dark);
+}
+
+.btn.alt {
+  background: transparent;
+  border: 1px solid #ffffff60;
+  color: var(--white);
+}
+
+.btn.alt:hover {
+  background: #ffffff15;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.eyebrow.light {
+  color: var(--red-light);
+}
+
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+/* Aviso de protótipo
+   ========================================================================== */
+.notice {
+  background: #f2f3f5;
+  color: #555d67;
+  font-size: 12px;
+  text-align: center;
+  padding: 8px 18px;
+}
+
+/* Cabeçalho / navegação
+   ========================================================================== */
+.nav {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav .wrap {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.mark {
+  font-size: 30px;
+  letter-spacing: -2px;
+  font-style: italic;
+  color: var(--red);
+  border-left: 4px solid var(--red);
+  padding-left: 7px;
+}
+
+.brand small {
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-weight: 650;
+  max-width: 145px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.menu {
+  display: none;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font: inherit;
+}
+
+/* Hero
+   ========================================================================== */
+.hero {
+  background: radial-gradient(ellipse at 80% 38%, #32363e 0%, #202329 40%, #15181c 78%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.hero .wrap {
+  min-height: 460px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 68px 0;
+}
+
+.hero .eyebrow {
+  color: var(--red-light);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  margin: 15px 0 20px;
+  max-width: 620px;
+}
+
+.hero h1 span {
+  color: #ff788a;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #c6c9d0;
+  max-width: 490px;
+  margin-bottom: 26px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.art {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Faixa de informações rápidas
+   ========================================================================== */
+.facts {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.facts .wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 25px 0;
+  gap: 20px;
+}
+
+.fact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fact b {
+  display: block;
+  font-size: 14px;
+}
+
+.fact small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sym {
+  color: var(--red);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Seções
+   ========================================================================== */
+.section {
+  padding: 76px 0;
+}
+
+.section h2 {
+  font-size: clamp(28px, 4vw, 41px);
+  line-height: 1.13;
+  letter-spacing: -.035em;
+  margin: 7px 0 12px;
+}
+
+.sub {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 0 0 30px;
+}
+
+/* Serviços */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.service {
+  border: 1px solid var(--line);
+  padding: 25px 20px;
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.service svg {
+  width: 38px;
+  height: 38px;
+  color: var(--red);
+  margin-bottom: 12px;
+}
+
+.service h3 {
+  font-size: 18px;
+  line-height: 1.25;
+  margin: 0 0 9px;
+}
+
+.service p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Sobre */
+.about {
+  background: var(--paper);
+}
+
+.about .wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.panel {
+  background: #252930;
+  color: var(--white);
+  border-radius: 12px;
+  padding: 35px;
+  border-left: 5px solid var(--red);
+}
+
+.panel strong {
+  font-size: 30px;
+  letter-spacing: -.03em;
+  display: block;
+  line-height: 1.2;
+}
+
+.panel p {
+  color: #d1d4db;
+  margin-bottom: 0;
+}
+
+/* Contato */
+.contact .wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.contact-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.contact-card p {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+.contact-card b {
+  color: var(--ink);
+  display: block;
+}
+
+.contact-card a:not(.btn) {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.contact-card .note {
+  margin: 15px 0 0;
+}
+
+/* Rodapé
+   ========================================================================== */
+.foot {
+  background: #171a1e;
+  color: #d1d4db;
+  padding: 28px 0 88px; /* espaço extra para o botão flutuante */
+}
+
+.foot .wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.foot strong {
+  color: var(--white);
+}
+
+.foot a {
+  text-decoration: underline;
+}
+
+/* Botão flutuante de ligação
+   ========================================================================== */
+.call-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  border-radius: 30px;
+  box-shadow: 0 4px 18px #0003;
+  font-size: 14px;
+}
+
+/* Responsivo
+   ========================================================================== */
+@media (max-width: 850px) {
+  .hero .wrap {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding: 52px 0 24px;
+  }
+
+  .art {
+    max-width: 480px;
+    margin: auto;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about .wrap,
+  .contact .wrap {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .nav .wrap {
+    flex-wrap: wrap;
+    min-height: 72px;
+    padding: 12px 0;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .links {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 6px 0 12px;
+  }
+
+  .links.open {
+    display: flex;
+  }
+
+  .links a:not(.btn) {
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .facts .wrap {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .hero .btn {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .panel {
+    padding: 25px;
+  }
+
+  .brand small {
+    max-width: 118px;
+  }
+
+  .call-float {
+    right: 12px;
+    bottom: 12px;
+    padding: 12px 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
