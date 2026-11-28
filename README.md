@@ -1,6 +1,8 @@
-# CTA — protótipo de landing page
+# CTA — Centro Técnico Automotivo
 
-Abra `index.html` no navegador. Não precisa instalar dependências, configurar banco ou executar servidor. Ilustração vetorial conceitual própria, sem imagens externas. Menu responsivo, links de navegação, telefone e mapa.
+Landing page da CTA – Centro Técnico Automotivo, oficina de manutenção e reparação de veículos no SIA, Brasília – DF.
+
+Abra `index.html` no navegador. Não precisa instalar dependências, configurar banco ou executar servidor. Ilustração vetorial própria, sem imagens externas. Menu responsivo, links de navegação, telefone e mapa.
 
 ## Estrutura
 
@@ -13,16 +15,13 @@ assets/
 ```
 
 ## Antes de publicar
-- Telefone (61) 3036-7087 informado pelo solicitante; links de ligação e botão flutuante configurados. Confirmar se há WhatsApp antes de adicionar esse canal. Validar nome, endereço, horários e serviços com o responsável.
-- Substituir a marca tipográfica por logotipo autorizado, caso disponível; confirmar as cores.
-- Obter autorização específica para publicação, conforme o termo de aceite. A versão atual está marcada como protótipo e usa noindex. Não contém fotografias nem depoimentos atribuídos à empresa.
-- Não apresentar a versão como site oficial ou avaliação do parceiro até haver autorização e avaliação reais.
+- Conferir com a oficina nome, endereço, telefone, horários e serviços, e obter a aprovação dela para publicar.
+- Confirmar se há WhatsApp antes de adicionar esse canal.
+- Substituir a marca tipográfica por logotipo oficial, caso disponível; confirmar as cores.
+- Testar o link do LinkedIn no rodapé.
 
-## Fontes públicas consultadas
+## Fontes das informações
 - https://br.linkedin.com/company/cta-oficina-mec%C3%A2nica (nome, segmento, lote)
-- https://www.google.com/maps/search/?api=1&query=CTA+Centro+T%C3%A9cnico+Automotivo+SIA+Bras%C3%ADlia&query_place_id=ChIJ5fKW7T8xWpMRZYIdUo7SCF0 (localização, telefone informado no cadastro)
+- https://www.google.com/maps/search/?api=1&query=CTA+Centro+T%C3%A9cnico+Automotivo+SIA+Bras%C3%ADlia&query_place_id=ChIJ5fKW7T8xWpMRZYIdUo7SCF0 (localização, telefone)
 - https://acharmecanico.com.br/mecanico/cta-centro-tecnico-automotivo-brasilia (horário, mecânica e troca de óleo)
 - https://www.solutudo.com.br/empresas/df/brasilia/funilaria-e-pintura/c-t-a-centro-tecnico-automotivo-38071191 (funilaria e pintura)
-
-## Evidências legítimas da atividade
-Registre o desenvolvimento, capturas da versão em execução e testes. Envie o protótipo ao parceiro para avaliação; registre a devolutiva real e anexe o aceite conforme orientações do professor. Se a avaliação não tiver acontecido, informe que está pendente.
