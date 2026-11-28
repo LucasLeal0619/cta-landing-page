@@ -19,8 +19,8 @@ assets/
 - Não apresentar a versão como site oficial ou avaliação do parceiro até haver autorização e avaliação reais.
 
 ## Fontes públicas consultadas
-- https://br.linkedin.com/company/cta-oficina-mec%C3%A2nica. (nome, segmento, lote)
-- https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJ5fKW7T8xWpMRZYIdUo7SCF0 (localização, telefone informado no cadastro)
+- https://br.linkedin.com/company/cta-oficina-mec%C3%A2nica (nome, segmento, lote)
+- https://www.google.com/maps/search/?api=1&query=CTA+Centro+T%C3%A9cnico+Automotivo+SIA+Bras%C3%ADlia&query_place_id=ChIJ5fKW7T8xWpMRZYIdUo7SCF0 (localização, telefone informado no cadastro)
 - https://acharmecanico.com.br/mecanico/cta-centro-tecnico-automotivo-brasilia (horário, mecânica e troca de óleo)
 - https://www.solutudo.com.br/empresas/df/brasilia/funilaria-e-pintura/c-t-a-centro-tecnico-automotivo-38071191 (funilaria e pintura)
 
